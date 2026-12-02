@@ -1,13 +1,13 @@
 ---
 title: "《喜雨亭记》：一亭之喜，源于万民之喜｜苏轼原文谱新曲"
-date: 2026-11-29
+date: 2026-12-01
 description: "苏轼《喜雨亭记》100% 原文谱新曲，无改写、无扩写。Grandevity Music 以华语民谣、台湾室内流行乐、76 BPM 与北宋电影级历史叙事，重现1062年凤翔久旱逢甘霖的民生喜悦。"
 author: "Grandevity Studio"
 category: "音乐"
 tags: ["喜雨亭记", "苏轼", "苏东坡", "唐宋八大家", "古文观止", "北宋文学", "古文新唱", "原文谱新曲", "古文歌曲", "华语民谣", "国风音乐", "中国风歌曲", "与民同乐", "Chamber-Pop", "Mandopop", "Grandevity Music"]
 ---
 
-发布日期：2026 年 11 月 29 日
+发布日期：2026 年 12 月 1 日
 
 Grandevity Music · Grandevity Studio · Classical Literature Reimagined in Music
 
@@ -21,7 +21,7 @@ Grandevity Music · Grandevity Studio · Classical Literature Reimagined in Musi
 
 于是，他以“喜雨”为亭命名，写下了流传千古的《喜雨亭记》。
 
-2026 年 11 月 29 日，Grandevity Music 推出《喜雨亭记》原文谱曲 MV，以温暖的华语民谣、当代台湾室内流行乐与电影级历史叙事，重新呈现这篇充满人文关怀的北宋散文。
+2026 年 12月 1 日，Grandevity Music 推出《喜雨亭记》原文谱曲 MV，以温暖的华语民谣、当代台湾室内流行乐与电影级历史叙事，重新呈现这篇充满人文关怀的北宋散文。
 
 全曲长 5 分 09 秒，以苏轼 100% 古文原文谱新曲，不改写、不扩写、不新增现代歌词，让原作的语言节奏、思想深度与喜悦之情，在现代音乐中自然流淌。
 
@@ -313,7 +313,7 @@ MV 以 1062 年北宋凤翔府为历史背景，通过电影级写实影像，�
 - 策划与发行：Grandevity Music / Grandevity Studio
 - 制作单位：Grandevity Limited（新西兰）
 - 正式 MV：[https://youtu.be/iVv7gaLKgEI](https://youtu.be/iVv7gaLKgEI)
-- 发布日期：2026 年 11 月 29 日
+- 发布日期：2026 年 12 月 1 日
 
 ## © 版权与授权
 

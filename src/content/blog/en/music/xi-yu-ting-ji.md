@@ -1,13 +1,13 @@
 ---
 title: "Record of the Pavilion of Joyful Rain: Su Shi’s Classical Chinese Prose Set to Music"
-date: 2026-11-29
+date: 2026-12-01
 description: "Su Shi's celebrated 1062 essay set to music in its complete original Classical Chinese text, blending Chinese acoustic folk, contemporary Taiwanese chamber-pop and cinematic Northern Song storytelling."
 author: "Grandevity Studio"
 category: "Music"
 tags: ["Su Shi", "Su Dongpo", "Xi Yu Ting Ji", "Record of the Pavilion of Joyful Rain", "Northern Song Dynasty", "Classical Chinese Literature", "Classical Chinese Prose", "Eight Great Prose Masters", "Guwen Guanzhi", "Chinese Acoustic Folk", "Taiwanese Chamber-Pop", "Mandopop", "Chinese Classical Literature Songs", "Chinese Music", "Grandevity Music"]
 ---
 
-Published: November 29, 2026
+Published: December 1, 2026
 
 Grandevity Music · Grandevity Studio · Classical Literature Reimagined in Music
 
@@ -25,7 +25,7 @@ At that very moment, Su Shi's newly constructed pavilion was completed.
 
 He named it the Pavilion of Joyful Rain and wrote an essay to ensure that this shared happiness would not be forgotten.
 
-On November 29, 2026, Grandevity Music presents *Record of the Pavilion of Joyful Rain* (《喜雨亭記》), a complete musical setting of Su Shi's celebrated Northern Song prose masterpiece.
+On December 1, 2026, Grandevity Music presents *Record of the Pavilion of Joyful Rain* (《喜雨亭記》), a complete musical setting of Su Shi's celebrated Northern Song prose masterpiece.
 
 The 5-minute-9-second composition preserves the entire original Classical Chinese text, with no rewritten, expanded, or newly added lyrics.
 
@@ -427,7 +427,7 @@ And so I have given the name to my pavilion.
 - Project: Classical Literature Reimagined in Music
 - Language: Mandarin Chinese
 - Official Music Video: [https://youtu.be/iVv7gaLKgEI](https://youtu.be/iVv7gaLKgEI)
-- Release Date: November 29, 2026
+- Release Date: December 1, 2026
 
 ## © Copyright and Licensing
 

@@ -1,13 +1,13 @@
 ---
 title: "《喜雨亭記》：一亭之喜，源於萬民之喜｜蘇軾原文譜新曲"
-date: 2026-11-29
+date: 2026-12-01
 description: "蘇軾《喜雨亭記》100% 原文譜新曲，無改寫、無擴寫。Grandevity Music 以華語民謠、台灣室內流行樂、76 BPM 與北宋電影級歷史敘事，重現1062年鳳翔久旱逢甘霖的民生喜悅。"
 author: "Grandevity Studio"
 category: "音樂"
 tags: ["喜雨亭記", "蘇軾", "蘇東坡", "唐宋八大家", "古文觀止", "北宋文學", "古文新唱", "原文譜新曲", "古文歌曲", "華語民謠", "國風音樂", "中國風歌曲", "與民同樂", "Chamber-Pop", "Mandopop", "Grandevity Music"]
 ---
 
-發布日期：2026 年 11 月 29 日
+發布日期：2026 年 12 月 1 日
 
 Grandevity Music · Grandevity Studio · Classical Literature Reimagined in Music
 
@@ -21,7 +21,7 @@ Grandevity Music · Grandevity Studio · Classical Literature Reimagined in Musi
 
 於是，他以「喜雨」為亭命名，寫下了流傳千古的《喜雨亭記》。
 
-2026 年 11 月 29 日，Grandevity Music 推出《喜雨亭記》原文譜曲 MV，以溫暖的華語民謠、當代台灣室內流行樂與電影級歷史敘事，重新呈現這篇充滿人文關懷的北宋散文。
+2026 年 12 月 1 日，Grandevity Music 推出《喜雨亭記》原文譜曲 MV，以溫暖的華語民謠、當代台灣室內流行樂與電影級歷史敘事，重新呈現這篇充滿人文關懷的北宋散文。
 
 全曲長 5 分 09 秒，以蘇軾 100% 古文原文譜新曲，不改寫、不擴寫、不新增現代歌詞，讓原作的語言節奏、思想深度與喜悅之情，在現代音樂中自然流淌。
 
@@ -313,7 +313,7 @@ MV 以 1062 年北宋鳳翔府為歷史背景，透過電影級寫實影像，�
 - 企劃與發行：Grandevity Music / Grandevity Studio
 - 製作單位：Grandevity Limited（紐西蘭）
 - 正式 MV：[https://youtu.be/iVv7gaLKgEI](https://youtu.be/iVv7gaLKgEI)
-- 發布日期：2026 年 11 月 29 日
+- 發布日期：2026 年 12 月 1 日
 
 ## © 版權與授權
 
